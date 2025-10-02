@@ -1,0 +1,77 @@
+.badge-pending {
+  background: rgba(239,68,68,0.18);
+  color: #fecaca;
+}
+
+.approval-section {
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: var(--card-shadow);
+  margin-top: 24px;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.approval-section h3 {
+  font-size: 18px;
+  color: var(--text);
+  margin-bottom: 20px;
+  font-weight: 900;
+}
+
+.signature-input-group {
+  margin-bottom: 24px;
+}
+
+.signature-input-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.signature-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid rgba(255,255,255,0.08);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.signature-input:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: var(--ring);
+}
+
+.approval-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.btn-reject {
+  background: #e53e3e;
+  color: white;
+}
+
+.btn-reject:hover {
+  background: #c53030;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(229, 62, 62, 0.3);
+}
+
+.btn-approve {
+  background: linear-gradient(135deg, var(--brand) 0%, var(--brand-2) 100%);
+  color: #0b1020;
+}
+
+.btn-approve:hover {
+  background: #2f855a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(56, 161, 105, 0.3);
+}

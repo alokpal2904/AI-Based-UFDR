@@ -1,0 +1,105 @@
+.notification-card {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: linear-gradient(135deg, var(--surface-2) 0%, var(--elevated) 100%);
+  color: var(--text);
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+  margin-bottom: 48px;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.notification-icon {
+  font-size: 48px;
+  opacity: 0.9;
+}
+
+.notification-content {
+  flex: 1;
+}
+
+.notification-content h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  font-weight: 900;
+}
+
+.pending-count {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.submissions-section h2 {
+  font-size: 22px;
+  color: var(--text);
+  margin-bottom: 20px;
+  font-weight: 900;
+}
+
+.submissions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.submission-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  background: var(--surface);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.25s;
+  box-shadow: var(--card-shadow);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.submission-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.submission-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.submission-id {
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--text);
+}
+
+.submission-by {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.submission-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.status-pending {
+  background: rgba(239,68,68,0.18);
+  color: #fecaca;
+}
+
+.status-pending .status-indicator {
+  background: #f56565;
+}
+
+.submission-arrow {
+  font-size: 20px;
+  color: var(--muted);
+}

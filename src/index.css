@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #0b1020;
+  --surface: #121732;
+  --surface-2: #0f1530;
+  --elevated: #171d3f;
+  --text: #e6e7ea;
+  --muted: #9aa3b2;
+  --brand: #6ea8ff;
+  --brand-2: #4f8dff;
+  --accent-green: #27d17f;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --card-shadow: 0 8px 26px rgba(8, 12, 32, 0.5);
+  --ring: 0 0 0 3px rgba(110, 168, 255, 0.18);
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Global utility tokens */
+.card {
+  background: var(--surface);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 14px;
+  box-shadow: var(--card-shadow);
+}
+
+.btn {
+  background: linear-gradient(135deg, var(--brand) 0%, var(--brand-2) 100%);
+  color: #0b1020;
+}
+
+/* App-wide containers adopt dark */
+.dashboard-container,
+.home-container,
+.investigation-container {
+  background: var(--bg);
+}
+
+/* Offset main content for fixed left sidebar */
+.App, .dashboard-container, .home-container, .investigation-container {
+  padding-left: 220px;
+}

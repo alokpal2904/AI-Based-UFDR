@@ -1,0 +1,103 @@
+.upload-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.upload-title {
+  font-size: 24px;
+  color: var(--text);
+  margin-bottom: 24px;
+  font-weight: 900;
+}
+
+.dropzone {
+  border: 2px dashed rgba(255,255,255,0.18);
+  border-radius: 14px;
+  padding: 80px 40px;
+  text-align: center;
+  background: var(--surface);
+  transition: all 0.3s;
+  cursor: pointer;
+  box-shadow: var(--card-shadow);
+}
+
+.dropzone:hover,
+.dropzone.active {
+  border-color: var(--brand);
+  background: rgba(110,168,255,0.08);
+}
+
+.dropzone-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.upload-icon-large {
+  font-size: 72px;
+  margin-bottom: 8px;
+}
+
+.dropzone-text {
+  font-size: 18px;
+  color: var(--text);
+  font-weight: 900;
+}
+
+.dropzone-or {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.browse-link {
+  color: var(--brand);
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.browse-link:hover {
+  color: #2c5282;
+}
+
+.upload-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.btn {
+  padding: 14px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-cancel {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,0.22);
+}
+
+.btn-cancel:hover {
+  background: rgba(110,168,255,0.12);
+  border-color: var(--brand);
+}
+
+.btn-upload-process {
+  background: linear-gradient(135deg, var(--brand) 0%, var(--brand-2) 100%);
+  color: #0b1020;
+  box-shadow: var(--card-shadow);
+}
+
+.btn-upload-process:hover {
+  filter: brightness(1.05);
+  transform: translateY(-2px);
+}

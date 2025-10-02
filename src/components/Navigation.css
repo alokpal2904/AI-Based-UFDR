@@ -1,0 +1,77 @@
+.navbar {
+  background: linear-gradient(135deg, var(--surface-2) 0%, var(--elevated) 100%);
+  box-shadow: 0 12px 30px rgba(8, 12, 32, 0.5);
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 220px;
+  z-index: 1000;
+  border-right: 1px solid rgba(255,255,255,0.06);
+}
+
+.nav-container {
+  height: 100%;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: stretch;
+}
+
+.nav-logo h1 {
+  font-size: 20px;
+  color: var(--text);
+  font-weight: 900;
+  margin: 0;
+  letter-spacing: 0.4px;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: stretch;
+  margin-top: 16px;
+}
+
+.nav-link {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 800;
+  padding: 12px 14px;
+  border-radius: 10px;
+  transition: all 0.25s;
+  display: block;
+}
+
+.nav-link:hover {
+  background: rgba(110,168,255,0.12);
+  color: var(--text);
+}
+
+.nav-link.active {
+  background: linear-gradient(135deg, rgba(110,168,255,0.15) 0%, rgba(79,141,255,0.25) 100%);
+  color: var(--text);
+  border: 1px solid rgba(110,168,255,0.35);
+}
+
+.btn-logout-nav {
+  padding: 10px 16px;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,0.22);
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+.btn-logout-nav:hover {
+  background: rgba(110,168,255,0.12);
+  border-color: var(--brand);
+  color: var(--text);
+  box-shadow: var(--ring);
+}

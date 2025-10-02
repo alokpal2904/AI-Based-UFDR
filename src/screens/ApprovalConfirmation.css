@@ -1,0 +1,61 @@
+.confirmation-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+.confirmation-card {
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 64px 48px;
+  text-align: center;
+  box-shadow: var(--card-shadow);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.success-icon {
+  font-size: 80px;
+  margin-bottom: 24px;
+  animation: scaleIn 0.5s ease-out;
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.confirmation-title {
+  font-size: 28px;
+  color: var(--text);
+  margin-bottom: 16px;
+  font-weight: 900;
+}
+
+.confirmation-message {
+  font-size: 16px;
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
+
+.btn-back {
+  padding: 14px 28px;
+  background: linear-gradient(135deg, var(--brand) 0%, var(--brand-2) 100%);
+  color: #0b1020;
+  border: none;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: all 0.25s;
+  box-shadow: var(--card-shadow);
+}
+
+.btn-back:hover {
+  filter: brightness(1.05);
+  transform: translateY(-2px);
+}
